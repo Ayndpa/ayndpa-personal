@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ji Fuyao — Developer & Builder</title>
+  <meta name="description" content="Ji Fuyao (Ayndpa) — Developer from Qingdao, building tools for games, systems, and the web. 58 repositories, 1.2k+ stars on GitHub." />
+  <meta property="og:title" content="Ji Fuyao — Developer & Builder" />
+  <meta property="og:description" content="Developer from Qingdao. Building tools people actually use." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=JetBrains+Mono:wght@400&family=Lora:ital,wght@1,400;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════
+       FROSTED NAV BAR
+  ═══════════════════════════════════ -->
+  <nav class="nav" id="main-nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="#" class="nav__wordmark" id="nav-logo">Ayndpa</a>
+      <ul class="nav__links" role="list">
+        <li><a href="#projects" class="nav__link" id="nav-projects">Projects</a></li>
+        <li><a href="#skills" class="nav__link" id="nav-skills">Stack</a></li>
+        <li><a href="#about" class="nav__link" id="nav-about">About</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a href="https://github.com/Ayndpa" target="_blank" rel="noopener" class="btn-filled" id="nav-github">GitHub →</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════
+       HERO
+  ═══════════════════════════════════ -->
+  <section class="hero" id="hero" aria-label="Hero section">
+    <div class="hero__bg" aria-hidden="true">
+      <img src="hero_sky.png" alt="" class="hero__bg-img" />
+      <div class="hero__bg-overlay"></div>
+    </div>
+
+    <div class="hero__inner">
+      <!-- Left column -->
+      <div class="hero__left">
+        <p class="hero__eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true">●</span>
+          山东青岛 · UTC+08:00
+        </p>
+        <h1 class="hero__headline">
+          <span class="hero__headline--serif">Building</span>
+          <span class="hero__headline--sans">things that</span>
+          <span class="hero__headline--serif hero__headline--serif-2">matter.</span>
+        </h1>
+        <p class="hero__sub">
+          Developer. Open sourcerer. I write tools for games,<br />
+          systems, and the web — then ship them.
+        </p>
+        <div class="hero__ctas">
+          <a href="#projects" class="btn-pill" id="hero-cta-projects">View Projects</a>
+          <a href="https://ifdian.net/a/ayndpa" target="_blank" rel="noopener" class="btn-pill btn-pill--ghost" id="hero-cta-support">爱发电 ↗</a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <span class="hero__stat-num">1.2k+</span>
+            <span class="hero__stat-label">GitHub Stars</span>
+          </div>
+          <div class="hero__stat-divider" aria-hidden="true"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-num">58</span>
+            <span class="hero__stat-label">Repositories</span>
+          </div>
+          <div class="hero__stat-divider" aria-hidden="true"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-num">87</span>
+            <span class="hero__stat-label">Forks</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       SECTION: FEATURED PROJECT (Violet Bloom)
+  ═══════════════════════════════════ -->
+  <section class="section" id="featured" aria-label="Featured project">
+    <div class="section__inner">
+      <div class="stamp-heading" aria-hidden="true">F E A T U R E D</div>
+      <div class="featured-layout">
+        <div class="featured-card violet-bloom" id="featured-connecttool">
+          <div class="featured-card__badge">★ 1.2k</div>
+          <h2 class="featured-card__title">ConnectTool</h2>
+          <p class="featured-card__desc">
+            A powerful C++ network tool that became the community's go-to solution. Archived at peak — 1.2k stars, 87 forks. The project that started it all.
+          </p>
+          <div class="featured-card__meta">
+            <span class="lang-dot lang-dot--cpp" aria-hidden="true"></span>
+            <span>C++</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span>87 forks</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span>Archived</span>
+          </div>
+          <a href="https://github.com/Ayndpa/ConnectTool" target="_blank" rel="noopener" class="featured-card__link" id="featured-connecttool-link">View Repository →</a>
+        </div>
+
+        <div class="featured-aside">
+          <div class="featured-aside__item" id="featured-stardew">
+            <div class="featured-aside__header">
+              <span class="featured-aside__stars">★ 26</span>
+              <a href="https://github.com/Ayndpa/stardew-valley-assistant" target="_blank" rel="noopener" class="featured-aside__link" id="stardew-link">stardew-valley-assistant →</a>
+            </div>
+            <p class="featured-aside__desc">Tauri + React + TypeScript 星露谷物语助手 — 模组管理、存档编辑、农场日历、利润计算、位置查询。</p>
+            <div class="featured-aside__meta">
+              <span class="lang-dot lang-dot--ts" aria-hidden="true"></span>
+              <span>TypeScript</span>
+            </div>
+          </div>
+
+          <div class="hairline" aria-hidden="true"></div>
+
+          <div class="featured-aside__item" id="featured-unturned">
+            <div class="featured-aside__header">
+              <span class="featured-aside__stars">★ 3</span>
+              <a href="https://github.com/Ayndpa/unturned-assistant" target="_blank" rel="noopener" class="featured-aside__link" id="unturned-link">unturned-assistant →</a>
+            </div>
+            <p class="featured-aside__desc">Tauri-based desktop assistant for the game Unturned. Rich UI for item databases, crafting guides, and server tools.</p>
+            <div class="featured-aside__meta">
+              <span class="lang-dot lang-dot--ts" aria-hidden="true"></span>
+              <span>TypeScript</span>
+            </div>
+          </div>
+
+          <div class="hairline" aria-hidden="true"></div>
+
+          <div class="featured-aside__item" id="featured-connectmod">
+            <div class="featured-aside__header">
+              <span class="featured-aside__stars">★ 3</span>
+              <a href="https://github.com/Ayndpa/ConnectMod" target="_blank" rel="noopener" class="featured-aside__link" id="connectmod-link">ConnectMod →</a>
+            </div>
+            <p class="featured-aside__desc">Java mod companion to ConnectTool. Extends the core network tool into the game modding ecosystem.</p>
+            <div class="featured-aside__meta">
+              <span class="lang-dot lang-dot--java" aria-hidden="true"></span>
+              <span>Java</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>Archived</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       SECTION: ALL PROJECTS
+  ═══════════════════════════════════ -->
+  <section class="section" id="projects" aria-label="All projects">
+    <div class="section__inner">
+      <div class="stamp-heading" aria-hidden="true">P R O J E C T S</div>
+
+      <div class="projects-grid" role="list">
+
+        <article class="project-row" id="proj-stardew" role="listitem">
+          <div class="project-row__left">
+            <h3 class="project-row__name">
+              <a href="https://github.com/Ayndpa/stardew-valley-assistant" target="_blank" rel="noopener" id="proj-stardew-link">stardew-valley-assistant</a>
+            </h3>
+            <p class="project-row__desc">基于 Tauri + React + TypeScript 构建的星露谷物语助手：模组管理、存档编辑、农场日历、利润计算、位置查询。</p>
+            <div class="project-row__meta">
+              <span class="lang-dot lang-dot--ts" aria-hidden="true"></span>
+              <span class="project-row__lang">TypeScript</span>
+              <span class="project-row__stat">★ 26</span>
+              <span class="project-row__stat">⑂ 1</span>
+            </div>
+          </div>
+          <a href="https://github.com/Ayndpa/stardew-valley-assistant" target="_blank" rel="noopener" class="project-row__cta" id="proj-stardew-cta" aria-label="View stardew-valley-assistant on GitHub">Learn More →</a>
+        </article>
+
+        <div class="hairline" aria-hidden="true"></div>
+
+        <article class="project-row" id="proj-unturned" role="listitem">
+          <div class="project-row__left">
+            <h3 class="project-row__name">
+              <a href="https://github.com/Ayndpa/unturned-assistant" target="_blank" rel="noopener" id="proj-unturned-link">unturned-assistant</a>
+            </h3>
+            <p class="project-row__desc">Tauri desktop assistant for Unturned — item database, crafting, server tools. Built with React + TypeScript.</p>
+            <div class="project-row__meta">
+              <span class="lang-dot lang-dot--ts" aria-hidden="true"></span>
+              <span class="project-row__lang">TypeScript</span>
+              <span class="project-row__stat">★ 3</span>
+            </div>
+          </div>
+          <a href="https://github.com/Ayndpa/unturned-assistant" target="_blank" rel="noopener" class="project-row__cta" id="proj-unturned-cta" aria-label="View unturned-assistant on GitHub">Learn More →</a>
+        </article>
+
+        <div class="hairline" aria-hidden="true"></div>
+
+        <article class="project-row" id="proj-dol" role="listitem">
+          <div class="project-row__left">
+            <h3 class="project-row__name">
+              <a href="https://github.com/Ayndpa/DOL-GuideToMe" target="_blank" rel="noopener" id="proj-dol-link">DOL-GuideToMe</a>
+            </h3>
+            <p class="project-row__desc">A guide and companion tool for Degrees of Lewdity — helping players navigate the game's complex systems.</p>
+            <div class="project-row__meta">
+              <span class="project-row__stat">★ 2</span>
+            </div>
+          </div>
+          <a href="https://github.com/Ayndpa/DOL-GuideToMe" target="_blank" rel="noopener" class="project-row__cta" id="proj-dol-cta" aria-label="View DOL-GuideToMe on GitHub">Learn More →</a>
+        </article>
+
+        <div class="hairline" aria-hidden="true"></div>
+
+        <article class="project-row" id="proj-crono" role="listitem">
+          <div class="project-row__left">
+            <h3 class="project-row__name">
+              <a href="https://github.com/Ayndpa/crono-frontend" target="_blank" rel="noopener" id="proj-crono-link">crono-frontend</a>
+            </h3>
+            <p class="project-row__desc">A frontend interface for Crono — polished TypeScript web UI with modern design patterns.</p>
+            <div class="project-row__meta">
+              <span class="lang-dot lang-dot--ts" aria-hidden="true"></span>
+              <span class="project-row__lang">TypeScript</span>
+              <span class="project-row__stat">★ 1</span>
+            </div>
+          </div>
+          <a href="https://github.com/Ayndpa/crono-frontend" target="_blank" rel="noopener" class="project-row__cta" id="proj-crono-cta" aria-label="View crono-frontend on GitHub">Learn More →</a>
+        </article>
+
+        <div class="hairline" aria-hidden="true"></div>
+
+        <article class="project-row" id="proj-win8" role="listitem">
+          <div class="project-row__left">
+            <h3 class="project-row__name">
+              <a href="https://github.com/Ayndpa/win8-tile-animation" target="_blank" rel="noopener" id="proj-win8-link">win8-tile-animation</a>
+            </h3>
+            <p class="project-row__desc">Windows 8 Metro tile animation system recreated in TypeScript — nostalgic live tile effects for the web.</p>
+            <div class="project-row__meta">
+              <span class="lang-dot lang-dot--ts" aria-hidden="true"></span>
+              <span class="project-row__lang">TypeScript</span>
+            </div>
+          </div>
+          <a href="https://github.com/Ayndpa/win8-tile-animation" target="_blank" rel="noopener" class="project-row__cta" id="proj-win8-cta" aria-label="View win8-tile-animation on GitHub">Learn More →</a>
+        </article>
+
+        <div class="hairline" aria-hidden="true"></div>
+
+        <article class="project-row" id="proj-os-override" role="listitem">
+          <div class="project-row__left">
+            <h3 class="project-row__name">
+              <a href="https://github.com/Ayndpa/os-override" target="_blank" rel="noopener" id="proj-os-link">os-override</a>
+            </h3>
+            <p class="project-row__desc">GDScript project for Godot Engine — an OS override system for game runtime behavior control.</p>
+            <div class="project-row__meta">
+              <span class="lang-dot lang-dot--gdscript" aria-hidden="true"></span>
+              <span class="project-row__lang">GDScript</span>
+            </div>
+          </div>
+          <a href="https://github.com/Ayndpa/os-override" target="_blank" rel="noopener" class="project-row__cta" id="proj-os-cta" aria-label="View os-override on GitHub">Learn More →</a>
+        </article>
+
+      </div>
+
+      <div class="projects-footer">
+        <a href="https://github.com/Ayndpa?tab=repositories" target="_blank" rel="noopener" class="btn-compact" id="all-repos-btn">View all 58 repositories →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       SECTION: TECH STACK
+  ═══════════════════════════════════ -->
+  <section class="section" id="skills" aria-label="Technology stack">
+    <div class="section__inner">
+      <div class="stamp-heading" aria-hidden="true">S T A C K</div>
+
+      <div class="skills-grid">
+        <div class="skill-card" id="skill-ts">
+          <div class="skill-card__icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M0 12v12h24V0H0zm19.341-.956c.61.152 1.074.423 1.501.865.221.236.549.666.575.77.008.03-1.036.73-1.668 1.123-.023.015-.115-.084-.217-.236-.31-.45-.633-.644-1.128-.678-.728-.05-1.196.331-1.192.967a.88.88 0 0 0 .102.45c.16.331.458.53 1.39.907 1.72.74 2.454 1.228 2.911 1.92.51.773.625 2.008.278 2.926-.38.998-1.325 1.676-2.655 1.9-.411.073-1.386.062-1.828-.018-.964-.172-1.878-.648-2.442-1.273-.221-.243-.652-.88-.625-.924.011-.016.11-.077.22-.141.108-.061.511-.294.892-.515l.69-.4.145.214c.202.308.643.731.91.872.766.404 1.817.347 2.335-.118a.883.883 0 0 0 .313-.72c0-.278-.035-.4-.18-.61-.186-.266-.567-.49-1.649-.96-1.238-.533-1.771-.864-2.259-1.39a3.165 3.165 0 0 1-.659-1.2c-.091-.339-.114-1.189-.042-1.531.255-1.197 1.158-2.03 2.461-2.278.423-.08 1.406-.05 1.821.053zm-5.634 1.002l.008.983H10.59v8.876H8.38v-8.876H5.258v-.964c0-.534.011-.98.026-.99.012-.016 1.913-.024 4.217-.02l4.195.012z"/></svg>
+          </div>
+          <h3 class="skill-card__name">TypeScript</h3>
+          <p class="skill-card__note">Primary language for web & desktop apps</p>
+        </div>
+
+        <div class="skill-card" id="skill-cpp">
+          <div class="skill-card__icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M22.394 6c-.167-.29-.398-.543-.652-.69L12.926.22c-.509-.294-1.34-.294-1.848 0L2.26 5.31c-.508.293-.923 1.013-.923 1.6v10.18c0 .294.104.62.271.91.167.29.398.543.652.69l8.816 5.09c.508.293 1.34.293 1.848 0l8.816-5.09c.254-.147.485-.4.652-.69.167-.29.27-.616.27-.91V6.91c.003-.294-.1-.62-.268-.91zM12 19.109c-3.92 0-7.109-3.19-7.109-7.109S8.08 4.891 12 4.891c2.455 0 4.605 1.254 5.857 3.153l-2.923 1.688c-.653-1.015-1.79-1.696-3.09-1.696-2.006 0-3.64 1.634-3.64 3.64s1.634 3.64 3.64 3.64c1.3 0 2.437-.68 3.09-1.697l2.923 1.688C16.605 17.856 14.455 19.11 12 19.11zm7.07-7.812h-.703v.703h-.703v-.703h-.703v-.703h.703v-.703h.703v.703h.703v.703zm2.343 0h-.703v.703h-.703v-.703h-.703v-.703h.703v-.703h.703v.703h.703v.703z"/></svg>
+          </div>
+          <h3 class="skill-card__name">C++</h3>
+          <p class="skill-card__note">Systems & game tooling (ConnectTool)</p>
+        </div>
+
+        <div class="skill-card" id="skill-tauri">
+          <div class="skill-card__icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm-.977 18.126c-3.379-.457-5.995-3.355-5.995-6.857 0-3.83 3.107-6.942 6.942-6.942 1.432 0 2.762.432 3.861 1.172l-1.26 1.26A5.168 5.168 0 0 0 12.97 6.1c-2.808 0-5.088 2.28-5.088 5.088 0 2.475 1.761 4.54 4.107 5.002l-.966 1.936zm5.96-2.962l-1.26-1.26a5.168 5.168 0 0 0 .657-2.535c0-2.475-1.761-4.54-4.107-5.002l.966-1.936c3.379.457 5.995 3.355 5.995 6.857 0 1.432-.432 2.762-1.172 3.861l-.079.015z"/></svg>
+          </div>
+          <h3 class="skill-card__name">Tauri</h3>
+          <p class="skill-card__note">Desktop apps with web frontends</p>
+        </div>
+
+        <div class="skill-card" id="skill-react">
+          <div class="skill-card__icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09c.278 0 .4.067.485.117.472.274.68 1.101.43 2.35-.3.047-.61.099-.924.165-.287-.395-.58-.789-.885-1.172.254-.403.537-.775.834-1.093.208-.08.42-.106.06.633zm-4.95 2.905c.27.414.543.833.794 1.272-.785.135-1.586.283-2.36.43-.25-.442-.518-.88-.795-1.322.254-.378.51-.754.773-1.116.511.238 1.052.485 1.588.736zm-4.56 1.637c.174-.027.35-.05.527-.07-.305.396-.594.8-.876 1.208-.285-.41-.557-.826-.817-1.249.383-.08.772-.15 1.166-.22v.331zm-2.386 4.092C3.67 10.85 5.336 10.04 7.2 9.43c.222.55.443 1.104.67 1.636C7.665 11.7 7.466 12.35 7.283 13c-.214.745-.41 1.487-.58 2.22-1.965-.64-3.612-1.508-3.612-2.217v-.001zm.6 3.08c.167-.01.34-.01.513 0 .267.403.552.799.85 1.187-.263.37-.525.746-.783 1.126-.524-.244-1.049-.494-1.574-.748.313-1.033.645-1.98.994-2.565zm6.977 6.254c-.278 0-.4-.067-.487-.117-.473-.273-.68-1.1-.43-2.35.3-.046.61-.099.925-.165.286.396.58.789.884 1.172-.253.402-.536.774-.833 1.092-.21.08-.42.106-.059.368zm4.948-2.906c-.27-.414-.543-.833-.793-1.272.784-.135 1.585-.283 2.36-.43.25.442.517.88.793 1.322-.253.378-.51.754-.773 1.116-.51-.238-1.052-.485-1.587-.736zm4.56-1.636c-.174.027-.35.05-.527.07.305-.396.594-.8.876-1.208.285.41.557.826.817 1.249-.383.08-.772.15-1.166.22v-.331zm2.386-4.092c1.946.647 3.612 1.509 3.612 2.217 0 .71-1.673 1.52-3.535 2.128-.222-.55-.444-1.104-.671-1.635.204-.635.402-1.284.585-1.936.214-.744.41-1.486.58-2.219l-.571.445zm-.6-3.08c-.167.01-.34.01-.513 0-.267-.403-.552-.8-.85-1.187.263-.37.525-.746.783-1.126.524.244 1.049.494 1.574.748-.313 1.033-.645 1.98-.994 2.565z"/></svg>
+          </div>
+          <h3 class="skill-card__name">React</h3>
+          <p class="skill-card__note">UI framework for complex interfaces</p>
+        </div>
+
+        <div class="skill-card" id="skill-java">
+          <div class="skill-card__icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8.851 18.56s-.917.534.653.714c1.902.218 2.874.187 4.969-.211 0 0 .552.346 1.321.646-4.699 2.013-10.633-.118-6.943-1.149M8.276 15.933s-1.028.761.542.924c2.032.209 3.636.227 6.413-.308 0 0 .384.389.987.602-5.679 1.661-12.007.13-7.942-1.218M13.116 11.475c1.158 1.333-.304 2.533-.304 2.533s2.939-1.518 1.589-3.418c-1.261-1.772-2.228-2.652 3.007-5.688 0-.001-8.216 2.051-4.292 6.573M19.33 20.504s.679.559-.747.991c-2.712.822-11.288 1.069-13.669.033-.856-.373.75-.89 1.254-.998.527-.114.828-.093.828-.093-.953-.671-6.156 1.317-2.643 1.887 9.58 1.553 17.462-.7 14.977-1.82M9.292 13.21s-4.362 1.036-1.544 1.412c1.189.159 3.561.123 5.77-.062 1.806-.152 3.618-.477 3.618-.477s-.637.272-1.098.587c-4.429 1.165-12.986.623-10.522-.568 2.082-1.006 3.776-.892 3.776-.892M17.116 17.584c4.503-2.34 2.421-4.589.968-4.285-.355.074-.515.138-.515.138s.132-.207.385-.297c2.875-1.011 5.086 2.981-.928 4.562 0-.001.07-.062.09-.118M14.401 0s2.494 2.494-2.365 6.33c-3.896 3.077-.888 4.832-.001 6.836-2.274-2.053-3.943-3.858-2.824-5.539 1.644-2.469 6.197-3.665 5.19-7.627M9.734 23.924c4.322.277 10.959-.153 11.116-2.198 0 0-.302.775-3.572 1.391-3.688.694-8.239.613-10.937.168 0-.001.553.457 3.393.639"/></svg>
+          </div>
+          <h3 class="skill-card__name">Java</h3>
+          <p class="skill-card__note">Modding & backend systems</p>
+        </div>
+
+        <div class="skill-card" id="skill-godot">
+          <div class="skill-card__icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm.37 4.5c.48 0 .87.39.87.87s-.39.87-.87.87-.87-.39-.87-.87.39-.87.87-.87zM7.9 7.34c.3-.3.79-.3 1.09 0 .3.3.3.79 0 1.09l-2.95 2.95c-.3.3-.79.3-1.09 0-.3-.3-.3-.79 0-1.09zm8.2 0l2.95 2.95c.3.3.3.79 0 1.09-.3.3-.79.3-1.09 0L15.01 8.43c-.3-.3-.3-.79 0-1.09.3-.3.78-.3 1.09 0zM12 8c2.21 0 4 1.79 4 4s-1.79 4-4 4-4-1.79-4-4 1.79-4 4-4zm-7.5 3.63c.48 0 .87.39.87.87s-.39.87-.87.87-.87-.39-.87-.87.39-.87.87-.87zm15 0c.48 0 .87.39.87.87s-.39.87-.87.87-.87-.39-.87-.87.39-.87.87-.87zm-9.61 5.04c.3.3.3.79 0 1.09L6.94 20.75c-.3.3-.79.3-1.09 0-.3-.3-.3-.79 0-1.09l2.95-2.99c.3-.3.79-.3 1.09 0zm4.22 0l2.95 2.99c.3.3.3.79 0 1.09-.3.3-.79.3-1.09 0l-2.95-2.99c-.3-.3-.3-.79 0-1.09.3-.3.79-.3 1.09 0zM12 18.75c.48 0 .87.39.87.87s-.39.87-.87.87-.87-.39-.87-.87.39-.87.87-.87z"/></svg>
+          </div>
+          <h3 class="skill-card__name">Godot / GDScript</h3>
+          <p class="skill-card__note">Game development & engine tools</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       SECTION: ABOUT
+  ═══════════════════════════════════ -->
+  <section class="section" id="about" aria-label="About">
+    <div class="section__inner">
+      <div class="stamp-heading" aria-hidden="true">A B O U T</div>
+
+      <div class="about-layout">
+        <div class="about-text">
+          <p class="about-lead">I build tools that sit at the intersection of games, systems, and the web — and I ship them.</p>
+          <p class="about-body">
+            Based in Qingdao, Shandong, I'm a developer who's been building open source tools since long before it was fashionable. My flagship project ConnectTool hit 1.2k stars before I archived it — a testament to the community that gathered around it.
+          </p>
+          <p class="about-body">
+            These days I'm focused on desktop-native experiences with Tauri, rich game companion apps, and the occasional system-level hack in C++. I believe in building things that are actually useful, with interfaces that respect the user's intelligence.
+          </p>
+          <div class="about-links">
+            <a href="https://github.com/Ayndpa" target="_blank" rel="noopener" class="btn-filled" id="about-github-btn">GitHub Profile</a>
+            <a href="https://ifdian.net/a/ayndpa" target="_blank" rel="noopener" class="btn-compact" id="about-support-btn">爱发电 · Support my work</a>
+          </div>
+        </div>
+
+        <div class="about-stats-panel">
+          <div class="stat-panel-item">
+            <span class="stat-panel-num">1,208</span>
+            <span class="stat-panel-label">Total Stars</span>
+          </div>
+          <div class="hairline" aria-hidden="true"></div>
+          <div class="stat-panel-item">
+            <span class="stat-panel-num">87</span>
+            <span class="stat-panel-label">Repository Forks</span>
+          </div>
+          <div class="hairline" aria-hidden="true"></div>
+          <div class="stat-panel-item">
+            <span class="stat-panel-num">58</span>
+            <span class="stat-panel-label">Public Repositories</span>
+          </div>
+          <div class="hairline" aria-hidden="true"></div>
+          <div class="stat-panel-item">
+            <span class="stat-panel-num">26</span>
+            <span class="stat-panel-label">GitHub Followers</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       COORDINATE FOOTER
+  ═══════════════════════════════════ -->
+  <footer class="footer" id="site-footer" role="contentinfo">
+    <div class="footer__inner">
+      <div class="footer__left">
+        <span class="footer__plus" aria-hidden="true">+</span>
+        <div class="footer__labels">
+          <span class="footer__label-main">Ji Fuyao</span>
+          <span class="footer__label-sub">Developer · Builder · Open Sourcerer</span>
+        </div>
+      </div>
+      <div class="footer__right">
+        <span class="footer__coord" id="footer-time" aria-live="polite" aria-label="Current time in Qingdao"></span>
+        <span class="footer__heart" aria-hidden="true">♥</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
